@@ -28,6 +28,7 @@ Ask for a new affiliate video "same style as buku final" and it is applied autom
 | `videos/dompet/` | 29 Nov 21.46 | Rendered → `dompet final.mp4` (footage: `scripts/fetch_dompet_footage.sh`) | https://claude.ai/artifact/TNL5U5hYB2ns7w3JLQMoza |
 | `videos/mic/` | 29 Nov 21.52 | Rendered → `mic final.mp4` (footage: `scripts/fetch_mic_footage.sh`) | https://claude.ai/artifact/7w1YT473U9fKL7FoNZtPEj |
 | `videos/headphone/` | 1 Dec 23.33 | Rendered → `headphone final.mp4` (footage: `scripts/fetch_headphone_footage.sh`) | https://claude.ai/artifact/LMYmEnj2RTxFF2pJQxCGvm |
+| `videos/skintific/` | 1 Dec 23.34(2) | **Preview only — waiting for the user's go-ahead to render** (footage: `scripts/fetch_skintific_footage.sh`) | https://claude.ai/artifact/KCD7G9yvceDBH6RRJ6gcjH |
 
 To render a Luqfa video later: `scripts/fetch_luqfa_footage.sh`, then
 `cd videos/luqfa-lotion-2 && npx hyperframes render -o "<name>.mp4" -f 30 -q delivery`.
