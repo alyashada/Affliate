@@ -1,0 +1,157 @@
+{
+ "title": "ANC Headphone — affiliate",
+ "duration": 11.81,
+ "section_cuts": [
+  1.82,
+  7.12
+ ],
+ "shots": [
+  [
+   0.0,
+   0.88,
+   1,
+   2.0,
+   "punch"
+  ],
+  [
+   0.88,
+   1.82,
+   1,
+   6.0,
+   "punch"
+  ],
+  [
+   1.82,
+   3.12,
+   1,
+   15.0,
+   "drift-in"
+  ],
+  [
+   3.12,
+   4.4,
+   1,
+   9.2,
+   "drift"
+  ],
+  [
+   4.4,
+   5.98,
+   1,
+   29.0,
+   "drift"
+  ],
+  [
+   5.98,
+   7.12,
+   1,
+   48.5,
+   "drift"
+  ],
+  [
+   7.12,
+   8.84,
+   1,
+   57.0,
+   "drift-in"
+  ],
+  [
+   8.84,
+   10.4,
+   1,
+   32.5,
+   "drift"
+  ],
+  [
+   10.4,
+   11.81,
+   1,
+   66.0,
+   "drift"
+  ]
+ ],
+ "groups": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   13,
+   15
+  ],
+  [
+   15,
+   17
+  ],
+  [
+   17,
+   19
+  ],
+  [
+   19,
+   21
+  ],
+  [
+   21,
+   24
+  ],
+  [
+   24,
+   26
+  ],
+  [
+   26,
+   29
+  ]
+ ],
+ "hook": {
+  "l1": "naik bas atau train?",
+  "l2": "tapi bising sangat?",
+  "end": 1.82
+ },
+ "titles": [
+  {
+   "start": 2.1,
+   "end": 7.0,
+   "title": "ANC Headphone",
+   "sub": "Active Noise Cancellation · Transparency Mode"
+  }
+ ],
+ "stickers": [
+  [
+   5.52,
+   "🔇",
+   810,
+   930,
+   -8
+  ],
+  [
+   7.56,
+   "👂",
+   800,
+   930,
+   8
+  ]
+ ],
+ "ending": {
+  "start": 10.4,
+  "items": [
+   {
+    "title": "ANC Headphone",
+    "sub": "Active Noise Cancellation · Transparency Mode"
+   }
+  ]
+ }
+}
